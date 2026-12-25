@@ -1,0 +1,6 @@
+'ARBC_OperatingRoom_2026.checkZeroCostOptimal_sound' depends on axioms: [propext, Quot.sound]
+'ARBC_OperatingRoom_2026.arbc_rep1_globally_optimal_zero_cost' depends on axioms: [propext, Quot.sound]
+'ARBC_OperatingRoom_2026.arbc_rep2_globally_optimal_zero_cost' depends on axioms: [propext, Quot.sound]
+'ARBC_OperatingRoom_2026.arbc_rep3_globally_optimal_zero_cost' depends on axioms: [propext, Quot.sound]
+'ARBC_OperatingRoom_2026.arbc_rep4_globally_optimal_zero_cost' depends on axioms: [propext, Quot.sound]
+'ARBC_OperatingRoom_2026.arbc_rep5_globally_optimal_zero_cost' depends on axioms: [propext, Quot.sound]

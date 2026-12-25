@@ -1,0 +1,132 @@
+[
+  {
+    "rep": 1,
+    "seed": 20261,
+    "rows": 60,
+    "cols": 305,
+    "arbc_status": "OPTIMAL",
+    "arbc_time_s": 0.1677,
+    "arbc": {
+      "gate1_pass": true,
+      "violations": 0,
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 0,
+      "overtime_cost_usd": 0,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 0
+    },
+    "greedy": {
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 56,
+      "overtime_cost_usd": 5600,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 5600
+    }
+  },
+  {
+    "rep": 2,
+    "seed": 20262,
+    "rows": 60,
+    "cols": 305,
+    "arbc_status": "OPTIMAL",
+    "arbc_time_s": 0.1934,
+    "arbc": {
+      "gate1_pass": true,
+      "violations": 0,
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 0,
+      "overtime_cost_usd": 0,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 0
+    },
+    "greedy": {
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 19,
+      "overtime_cost_usd": 1900,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 1900
+    }
+  },
+  {
+    "rep": 3,
+    "seed": 20263,
+    "rows": 60,
+    "cols": 305,
+    "arbc_status": "OPTIMAL",
+    "arbc_time_s": 0.1779,
+    "arbc": {
+      "gate1_pass": true,
+      "violations": 0,
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 0,
+      "overtime_cost_usd": 0,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 0
+    },
+    "greedy": {
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 37,
+      "overtime_cost_usd": 3700,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 3700
+    }
+  },
+  {
+    "rep": 4,
+    "seed": 20264,
+    "rows": 60,
+    "cols": 305,
+    "arbc_status": "OPTIMAL",
+    "arbc_time_s": 0.0673,
+    "arbc": {
+      "gate1_pass": true,
+      "violations": 0,
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 0,
+      "overtime_cost_usd": 0,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 0
+    },
+    "greedy": {
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 29,
+      "overtime_cost_usd": 2900,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 2900
+    }
+  },
+  {
+    "rep": 5,
+    "seed": 20265,
+    "rows": 60,
+    "cols": 305,
+    "arbc_status": "OPTIMAL",
+    "arbc_time_s": 0.1113,
+    "arbc": {
+      "gate1_pass": true,
+      "violations": 0,
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 0,
+      "overtime_cost_usd": 0,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 0
+    },
+    "greedy": {
+      "scheduled": 50,
+      "cancelled": 0,
+      "overtime_units": 31,
+      "overtime_cost_usd": 3100,
+      "penalty_cost_usd": 0,
+      "total_cost_usd": 3100
+    }
+  }
+]

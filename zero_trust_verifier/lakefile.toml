@@ -1,0 +1,10 @@
+name = "arbc_proofs"
+version = "0.1.0"
+defaultTargets = []
+
+[[lean_lib]]
+name = "proofs"
+
+[[lean_exe]]
+name = "arbc_verify"
+root = "proofs.ARBC_VerifyCLI"

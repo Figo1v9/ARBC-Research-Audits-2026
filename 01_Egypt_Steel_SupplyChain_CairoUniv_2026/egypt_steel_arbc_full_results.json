@@ -1,0 +1,1475 @@
+{
+  "paper_verbatim": {
+    "citation": "Abdelaziz, M.S.; Abdelmaguid, T.F. (2026). Impact of Circular Economy and Key Operational Parameters on Steel Supply Chain Performance Under a Dedicated Warehousing Policy: A Multi-Objective Case Study. Logistics, 10(6), 139.",
+    "affiliation": "Department of Mechanical Design and Production, Faculty of Engineering, Cairo University, Giza 12613, Egypt",
+    "doi": "https://doi.org/10.3390/logistics10060139",
+    "published_date": "17 June 2026",
+    "Nt": 9,
+    "Ni": 2,
+    "Np": 4,
+    "Nw": 3,
+    "Nc": 2,
+    "Nm": 3,
+    "Nd": 2,
+    "annual_cap_long": 4700000.0,
+    "annual_cap_flat": 2300000.0,
+    "BOM_iron_ore": 0.586,
+    "BOM_scrap": 0.2,
+    "BOM_pitch_coke_cal": 0.045,
+    "BOM_ferro_alloys_cal": 0.02,
+    "Cpurch_iron_ore": [
+      4000.0,
+      5167.0,
+      6333.0,
+      7500.0
+    ],
+    "Cpurch_scrap": [
+      18000.0,
+      18667.0,
+      19333.0,
+      20000.0
+    ],
+    "Cpurch_pitch_coke": [
+      15000.0,
+      16667.0,
+      18333.0,
+      20000.0
+    ],
+    "Cpurch_ferro_alloys": [
+      57000.0,
+      58000.0,
+      59000.0,
+      60000.0
+    ],
+    "Cprod_long": [
+      4800.0,
+      5200.0,
+      5600.0,
+      6000.0
+    ],
+    "Cprod_flat": [
+      5400.0,
+      5500.0,
+      5600.0,
+      5700.0
+    ],
+    "Cinv": [
+      600.0,
+      900.0,
+      1200.0
+    ],
+    "Cm_trip": [
+      20000.0,
+      120000.0,
+      900000.0
+    ],
+    "TC_mode": [
+      25.0,
+      800.0,
+      2500.0
+    ],
+    "Epit": [
+      550.0,
+      550.0,
+      420.0,
+      420.0
+    ],
+    "Cept_elec": 2.33,
+    "Cept_gas": 0.72,
+    "Apit": [
+      1.8,
+      2.01,
+      2.22,
+      2.43
+    ],
+    "tau": 0.15,
+    "published_table5": {
+      "cost_min": {
+        "cost_B": 55.94548636908,
+        "tard_mo": 3.6,
+        "emiss_Mkg": 2072.18
+      },
+      "tard_min": {
+        "cost_B": 3142.28,
+        "tard_mo": 0.0,
+        "emiss_Mkg": 2175.74
+      },
+      "emiss_min": {
+        "cost_B": 5237.61,
+        "tard_mo": 3.6,
+        "emiss_Mkg": 2071.51952067
+      }
+    },
+    "published_table6": [
+      {
+        "id": 24,
+        "cost_B": 57.86,
+        "tard_mo": 3.6,
+        "emiss_Mkg": 2129.67,
+        "eps_tard": 3.96,
+        "eps_emiss_Mkg": 2476.049015
+      },
+      {
+        "id": 7,
+        "cost_B": 58.18,
+        "tard_mo": 0.99,
+        "emiss_Mkg": 2096.13,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2206.362685
+      },
+      {
+        "id": 11,
+        "cost_B": 58.51,
+        "tard_mo": 1.96,
+        "emiss_Mkg": 2093.21,
+        "eps_tard": 1.98,
+        "eps_emiss_Mkg": 2071.519521
+      },
+      {
+        "id": 2,
+        "cost_B": 58.7,
+        "tard_mo": 0.0,
+        "emiss_Mkg": 2206.36,
+        "eps_tard": 0.0,
+        "eps_emiss_Mkg": 2206.362685
+      },
+      {
+        "id": 6,
+        "cost_B": 58.89,
+        "tard_mo": 0.99,
+        "emiss_Mkg": 2137.66,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2071.519521
+      },
+      {
+        "id": 8,
+        "cost_B": 59.1,
+        "tard_mo": 0.6,
+        "emiss_Mkg": 2126.2,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2341.20585
+      },
+      {
+        "id": 1,
+        "cost_B": 59.8,
+        "tard_mo": 0.048,
+        "emiss_Mkg": 2110.94,
+        "eps_tard": 0.0,
+        "eps_emiss_Mkg": 2071.519521
+      }
+    ]
+  },
+  "paper_audit": {
+    "total_table6_solutions": 7,
+    "infeasible_vs_own_eps_count": 3,
+    "dominated_solutions_count": 2,
+    "strictly_valid_pareto_count": 3,
+    "sol24_waste_vs_table5_B_EGP": 1.9145,
+    "sol6_waste_vs_sol7_B_EGP": 0.71,
+    "knee_sol7_true_premium_over_table5_B_EGP": 2.2345,
+    "knee_sol7_true_premium_pct": 3.99,
+    "paper_claimed_knee_premium_pct": 0.55,
+    "gurobi_5pct_gap_exposure_on_knee_B_EGP": 2.909,
+    "envelope_theorem_max_possible_cost_increase_for_plus15_rawmat_pct": 15.0,
+    "paper_claimed_plus15_rawmat_cost_increase_pct": 32.6,
+    "paper_claimed_minus15_rawmat_cost_change_pct": 0.0,
+    "row_audits": [
+      {
+        "id": 24,
+        "cost_B": 57.86,
+        "tard_mo": 3.6,
+        "emiss_Mkg": 2129.67,
+        "eps_tard": 3.96,
+        "eps_emiss_Mkg": 2476.049015,
+        "violations": [],
+        "dominations": [
+          "Strictly dominated by Table 5 Cost-Min (+1.915B EGP / +3.42%, +57.49M kg CO2)"
+        ],
+        "strictly_valid_pareto": false
+      },
+      {
+        "id": 7,
+        "cost_B": 58.18,
+        "tard_mo": 0.99,
+        "emiss_Mkg": 2096.13,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2206.362685,
+        "violations": [],
+        "dominations": [],
+        "strictly_valid_pareto": true
+      },
+      {
+        "id": 11,
+        "cost_B": 58.51,
+        "tard_mo": 1.96,
+        "emiss_Mkg": 2093.21,
+        "eps_tard": 1.98,
+        "eps_emiss_Mkg": 2071.519521,
+        "violations": [
+          "Emissions exceeds eps_Emiss by +21.69 M kg CO2 (+1.05%)"
+        ],
+        "dominations": [],
+        "strictly_valid_pareto": false
+      },
+      {
+        "id": 2,
+        "cost_B": 58.7,
+        "tard_mo": 0.0,
+        "emiss_Mkg": 2206.36,
+        "eps_tard": 0.0,
+        "eps_emiss_Mkg": 2206.362685,
+        "violations": [],
+        "dominations": [],
+        "strictly_valid_pareto": true
+      },
+      {
+        "id": 6,
+        "cost_B": 58.89,
+        "tard_mo": 0.99,
+        "emiss_Mkg": 2137.66,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2071.519521,
+        "violations": [
+          "Emissions exceeds eps_Emiss by +66.14 M kg CO2 (+3.19%)"
+        ],
+        "dominations": [
+          "Strictly dominated by Sol 7 (+0.710B EGP / +1.22%, +41.53M kg CO2)"
+        ],
+        "strictly_valid_pareto": false
+      },
+      {
+        "id": 8,
+        "cost_B": 59.1,
+        "tard_mo": 0.6,
+        "emiss_Mkg": 2126.2,
+        "eps_tard": 0.99,
+        "eps_emiss_Mkg": 2341.20585,
+        "violations": [],
+        "dominations": [],
+        "strictly_valid_pareto": true
+      },
+      {
+        "id": 1,
+        "cost_B": 59.8,
+        "tard_mo": 0.048,
+        "emiss_Mkg": 2110.94,
+        "eps_tard": 0.0,
+        "eps_emiss_Mkg": 2071.519521,
+        "violations": [
+          "Tardiness exceeds eps_Tard by +0.048 mo",
+          "Emissions exceeds eps_Emiss by +39.42 M kg CO2 (+1.90%)"
+        ],
+        "dominations": [],
+        "strictly_valid_pareto": false
+      }
+    ]
+  },
+  "traditional_erp_baseline": {
+    "cost_M_EGP": 62850.6,
+    "cost_B_EGP": 62.8506,
+    "tard_mo": 1.35,
+    "emiss_Mkg": 2055.92,
+    "breakdown_M_EGP": {
+      "fixed": 1719.0,
+      "prod_pack_water": 19166.6,
+      "raw_materials": 32015.9,
+      "energy": 3153.7,
+      "inventory": 385.4,
+      "transport": 6410.0
+    }
+  },
+  "arbc_pareto_audit": [
+    {
+      "name": "S1_Cost_Min",
+      "cost_M_EGP": 56378.0548,
+      "cost_B_EGP": 56.3781,
+      "tard_mo": 2.9439,
+      "emiss_Mkg": 2090.12,
+      "eps_tard": null,
+      "eps_emiss": null,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    },
+    {
+      "name": "P1_Zero_Tardiness",
+      "cost_M_EGP": 57385.5419,
+      "cost_B_EGP": 57.3855,
+      "tard_mo": 0.0,
+      "emiss_Mkg": 2140.59,
+      "eps_tard": 0.0,
+      "eps_emiss": null,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    },
+    {
+      "name": "P2_Tight_Service",
+      "cost_M_EGP": 56934.679,
+      "cost_B_EGP": 56.9347,
+      "tard_mo": 0.5,
+      "emiss_Mkg": 2118.36,
+      "eps_tard": 0.5,
+      "eps_emiss": null,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    },
+    {
+      "name": "P3_Knee_Balanced",
+      "cost_M_EGP": 57083.9145,
+      "cost_B_EGP": 57.0839,
+      "tard_mo": 0.99,
+      "emiss_Mkg": 1907.22,
+      "eps_tard": 0.99,
+      "eps_emiss": 1938.3,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    },
+    {
+      "name": "P4_Mid_Tradeoff",
+      "cost_M_EGP": 56977.7211,
+      "cost_B_EGP": 56.9777,
+      "tard_mo": 1.98,
+      "emiss_Mkg": 1883.0,
+      "eps_tard": 1.98,
+      "eps_emiss": 1883.0,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    },
+    {
+      "name": "P5_Low_Carbon",
+      "cost_M_EGP": 57217.9596,
+      "cost_B_EGP": 57.218,
+      "tard_mo": 2.5,
+      "emiss_Mkg": 1836.1,
+      "eps_tard": 2.5,
+      "eps_emiss": 1836.1,
+      "eps_viol_tard": 0.0,
+      "eps_viol_emiss": 0.0,
+      "dominated_by": []
+    }
+  ],
+  "lean4_verified_count": 15,
+  "lean4_total_proofs": 17,
+  "scenarios": {
+    "S1_Cost_Min": {
+      "params": {
+        "objective_mode": "cost"
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1316.77,
+        "solve_ms": 471.79,
+        "status": "OPTIMAL",
+        "obj": 56378.054810428504,
+        "bound": 56378.054810428504,
+        "gap_pct": 0,
+        "nodes": 13,
+        "proof_exists": true,
+        "proof_bytes": 888696,
+        "tail": [
+          "OPTIMAL S1_Cost_Min obj=56378.054810 bound=56378.054810 gapPct=0.0000% rootLP=56138.344572 vars=1186 rows=625 nodes=13 pivots=12244 cuts=21 maxViol=3.20e-14 loadMs=2.6 solveMs=471.8 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\S1_Cost_Min.arbcproof treeNodes=253 eps=1975366415102561638 emitMs=826.5"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56378.0548,
+        "cost_B_EGP": 56.3781,
+        "tard_mo": 2.9439,
+        "emiss_Mkg": 2090.12
+      },
+      "highs_0pct": {
+        "ms": 1106.7,
+        "metrics": {
+          "cost_B_EGP": 56.3781,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        },
+        "obj": 56378.05481
+      },
+      "highs_5pct": {
+        "ms": 34.39,
+        "metrics": {
+          "cost_B_EGP": 56.8761,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2089.28
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1147.06,
+        "metrics": {
+          "cost_B_EGP": 56.3781,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 84297.64,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=370910247889293593958) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=253 scaledObj=37091024788929359395804734000 Sx=6578982711207060000 eps=370910247889293593958"
+      }
+    },
+    "S2_Tardiness_Min": {
+      "params": {
+        "objective_mode": "tardiness"
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1028.22,
+        "solve_ms": 313.41,
+        "status": "OPTIMAL",
+        "obj": 57.38632724599995,
+        "bound": 57.38632724599995,
+        "gap_pct": 0,
+        "nodes": 13,
+        "proof_exists": true,
+        "proof_bytes": 587927,
+        "tail": [
+          "OPTIMAL S2_Tardiness_Min obj=57.386327 bound=57.386327 gapPct=0.0000% rootLP=57.159378 vars=1186 rows=625 nodes=13 pivots=7804 cuts=18 maxViol=2.84e-14 loadMs=2.6 solveMs=313.4 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\S2_Tardiness_Min.arbcproof treeNodes=191 eps=2295 emitMs=697.3"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 57385.5419,
+        "cost_B_EGP": 57.3855,
+        "tard_mo": 0.0,
+        "emiss_Mkg": 2140.59
+      },
+      "highs_0pct": {
+        "ms": 1161.48,
+        "metrics": {
+          "cost_B_EGP": 57.3855,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2140.59
+        },
+        "obj": 57.386327
+      },
+      "highs_5pct": {
+        "ms": 29.91,
+        "metrics": {
+          "cost_B_EGP": 57.9025,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2139.75
+        },
+        "waste_vs_arbc_M_EGP": 517.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 724.0,
+        "metrics": {
+          "cost_B_EGP": 57.3855,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2140.59
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 63338.99,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=2295) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=191 scaledObj=229545308984 Sx=4000 eps=2295"
+      }
+    },
+    "S3_Emissions_Min": {
+      "params": {
+        "objective_mode": "emissions"
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 764.01,
+        "solve_ms": 294.38,
+        "status": "OPTIMAL",
+        "obj": 18197.6079312849,
+        "bound": 18197.6079312849,
+        "gap_pct": 0,
+        "nodes": 17,
+        "proof_exists": true,
+        "proof_bytes": 337063,
+        "tail": [
+          "OPTIMAL S3_Emissions_Min obj=18197.607931 bound=18197.607931 gapPct=0.0000% rootLP=18197.324200 vars=1186 rows=625 nodes=17 pivots=7877 cuts=11 maxViol=2.84e-14 loadMs=2.6 solveMs=294.4 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\S3_Emissions_Min.arbcproof treeNodes=77 eps=-5121808571317286376 emitMs=448.8"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 57643.6458,
+        "cost_B_EGP": 57.6436,
+        "tard_mo": 3.0488,
+        "emiss_Mkg": 1814.0
+      },
+      "highs_0pct": {
+        "ms": 1365.09,
+        "metrics": {
+          "cost_B_EGP": 57.6436,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1814.0
+        },
+        "obj": 18197.607931
+      },
+      "highs_5pct": {
+        "ms": 34.15,
+        "metrics": {
+          "cost_B_EGP": 58.4866,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1834.65
+        },
+        "waste_vs_arbc_M_EGP": 843.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 36.32,
+        "metrics": {
+          "cost_B_EGP": 57.8698,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1814.0
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 26186.61,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=898768651040450742808) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=77 scaledObj=89876865104045074280864492700 Sx=4938938427700200000 eps=898768651040450742808"
+      }
+    },
+    "P1_Zero_Tardiness": {
+      "params": {
+        "objective_mode": "augmecon",
+        "eps_tard": 0.0
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 626,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 759.93,
+        "solve_ms": 322.44,
+        "status": "OPTIMAL",
+        "obj": 57387.681905886166,
+        "bound": 57387.681905886166,
+        "gap_pct": 0,
+        "nodes": 13,
+        "proof_exists": true,
+        "proof_bytes": 208455,
+        "tail": [
+          "OPTIMAL P1_Zero_Tardiness obj=57387.681906 bound=57387.681906 gapPct=0.0000% rootLP=57160.653790 vars=1186 rows=626 nodes=13 pivots=7895 cuts=19 maxViol=2.84e-14 loadMs=2.6 solveMs=322.4 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\P1_Zero_Tardiness.arbcproof treeNodes=39 eps=2295507 emitMs=418.9"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 57385.5419,
+        "cost_B_EGP": 57.3855,
+        "tard_mo": 0.0,
+        "emiss_Mkg": 2140.59
+      },
+      "highs_0pct": {
+        "ms": 236.88,
+        "metrics": {
+          "cost_B_EGP": 57.3855,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2140.59
+        },
+        "obj": 57387.681906
+      },
+      "highs_5pct": {
+        "ms": 32.18,
+        "metrics": {
+          "cost_B_EGP": 57.8835,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2139.75
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 529.69,
+        "metrics": {
+          "cost_B_EGP": 57.3855,
+          "tard_mo": 0.0,
+          "emiss_Mkg": 2140.59
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 14758.62,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=2295507) | MPS_MATCH=EXACT | vars=1186 rows=626 treeNodes=39 scaledObj=229550727623545 Sx=4000 eps=2295507"
+      }
+    },
+    "P2_Tight_Service": {
+      "params": {
+        "objective_mode": "augmecon",
+        "eps_tard": 0.5
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 626,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1005.09,
+        "solve_ms": 534.89,
+        "status": "OPTIMAL",
+        "obj": 56936.82175600401,
+        "bound": 56936.82175600401,
+        "gap_pct": 0,
+        "nodes": 33,
+        "proof_exists": true,
+        "proof_bytes": 316717,
+        "tail": [
+          "OPTIMAL P2_Tight_Service obj=56936.821756 bound=56936.821756 gapPct=0.0000% rootLP=56708.164098 vars=1186 rows=626 nodes=33 pivots=7476 cuts=22 maxViol=2.84e-14 loadMs=4.3 solveMs=534.9 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\P2_Tight_Service.arbcproof treeNodes=65 eps=2288581969437665929 emitMs=450.6"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56934.679,
+        "cost_B_EGP": 56.9347,
+        "tard_mo": 0.5,
+        "emiss_Mkg": 2118.36
+      },
+      "highs_0pct": {
+        "ms": 1178.38,
+        "metrics": {
+          "cost_B_EGP": 56.9347,
+          "tard_mo": 0.5,
+          "emiss_Mkg": 2118.36
+        },
+        "obj": 56936.821756
+      },
+      "highs_5pct": {
+        "ms": 37.84,
+        "metrics": {
+          "cost_B_EGP": 57.4536,
+          "tard_mo": 0.5,
+          "emiss_Mkg": 2117.48
+        },
+        "waste_vs_arbc_M_EGP": 518.9
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 977.09,
+        "metrics": {
+          "cost_B_EGP": 56.9351,
+          "tard_mo": 0.5,
+          "emiss_Mkg": 2118.37
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 22622.79,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=20735326043147217545) | MPS_MATCH=EXACT | vars=1186 rows=626 treeNodes=65 scaledObj=2073532604314721754501556935 Sx=36418130488572000 eps=20735326043147217545"
+      }
+    },
+    "P3_Knee_Balanced": {
+      "params": {
+        "objective_mode": "augmecon",
+        "eps_tard": 0.99,
+        "eps_emiss": 1938.3
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 627,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1822.79,
+        "solve_ms": 893.86,
+        "status": "OPTIMAL",
+        "obj": 57085.870616592736,
+        "bound": 57085.870616592736,
+        "gap_pct": 0,
+        "nodes": 72,
+        "proof_exists": true,
+        "proof_bytes": 545401,
+        "tail": [
+          "OPTIMAL P3_Knee_Balanced obj=57085.870617 bound=57085.870617 gapPct=0.0000% rootLP=56632.790014 vars=1186 rows=627 nodes=72 pivots=16129 cuts=13 maxViol=2.13e-14 loadMs=2.6 solveMs=893.9 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\P3_Knee_Balanced.arbcproof treeNodes=121 eps=-8873019628310444513 emitMs=910.0"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 57083.9145,
+        "cost_B_EGP": 57.0839,
+        "tard_mo": 0.99,
+        "emiss_Mkg": 1907.22
+      },
+      "highs_0pct": {
+        "ms": 1280.8,
+        "metrics": {
+          "cost_B_EGP": 57.0839,
+          "tard_mo": 0.99,
+          "emiss_Mkg": 1907.22
+        },
+        "obj": 57085.870617
+      },
+      "highs_5pct": {
+        "ms": 44.22,
+        "metrics": {
+          "cost_B_EGP": 57.8535,
+          "tard_mo": 0.99,
+          "emiss_Mkg": 1938.3
+        },
+        "waste_vs_arbc_M_EGP": 769.6
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 3313.68,
+        "metrics": {
+          "cost_B_EGP": 57.0848,
+          "tard_mo": 0.99,
+          "emiss_Mkg": 1907.3
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 43531.48,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=4291641161088028174142195231) | MPS_MATCH=EXACT | vars=1186 rows=627 treeNodes=121 scaledObj=429164116108802817414219523157829000 Sx=7517869333923419532600000 eps=4291641161088028174142195231"
+      }
+    },
+    "P4_Mid_Tradeoff": {
+      "params": {
+        "objective_mode": "augmecon",
+        "eps_tard": 1.98,
+        "eps_emiss": 1883.0
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 627,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 4786.29,
+        "solve_ms": 823.09,
+        "status": "OPTIMAL",
+        "obj": 56979.7025173732,
+        "bound": 56979.7025173732,
+        "gap_pct": 0,
+        "nodes": 76,
+        "proof_exists": true,
+        "proof_bytes": 3952223,
+        "tail": [
+          "OPTIMAL P4_Mid_Tradeoff obj=56979.702517 bound=56979.702517 gapPct=0.0000% rootLP=56678.335305 vars=1186 rows=627 nodes=76 pivots=12607 cuts=16 maxViol=1.36e-12 loadMs=3.2 solveMs=823.1 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\P4_Mid_Tradeoff.arbcproof treeNodes=1109 eps=1371253262775759871 emitMs=3948.9"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56977.7211,
+        "cost_B_EGP": 56.9777,
+        "tard_mo": 1.98,
+        "emiss_Mkg": 1883.0
+      },
+      "highs_0pct": {
+        "ms": 1415.93,
+        "metrics": {
+          "cost_B_EGP": 56.9777,
+          "tard_mo": 1.98,
+          "emiss_Mkg": 1883.0
+        },
+        "obj": 56979.702517
+      },
+      "highs_5pct": {
+        "ms": 43.35,
+        "metrics": {
+          "cost_B_EGP": 58.1007,
+          "tard_mo": 1.98,
+          "emiss_Mkg": 1883.0
+        },
+        "waste_vs_arbc_M_EGP": 1123.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 2171.63,
+        "metrics": {
+          "cost_B_EGP": 56.9809,
+          "tard_mo": 1.98,
+          "emiss_Mkg": 1883.0
+        }
+      },
+      "lean4": {
+        "lean_ok": false,
+        "lean_ms": 180000.0,
+        "lean_verdict": "TIMEOUT_180s"
+      }
+    },
+    "P5_Low_Carbon": {
+      "params": {
+        "objective_mode": "augmecon",
+        "eps_tard": 2.5,
+        "eps_emiss": 1836.1
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 627,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 2182.1,
+        "solve_ms": 772.09,
+        "status": "OPTIMAL",
+        "obj": 57219.92004857396,
+        "bound": 57219.92004857396,
+        "gap_pct": 0,
+        "nodes": 63,
+        "proof_exists": true,
+        "proof_bytes": 1537918,
+        "tail": [
+          "OPTIMAL P5_Low_Carbon obj=57219.920049 bound=57219.920049 gapPct=0.0000% rootLP=56936.040298 vars=1186 rows=627 nodes=63 pivots=13556 cuts=21 maxViol=1.14e-12 loadMs=3.1 solveMs=772.1 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\P5_Low_Carbon.arbcproof treeNodes=425 eps=-2663612929385761969 emitMs=1395.5"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 57217.9596,
+        "cost_B_EGP": 57.218,
+        "tard_mo": 2.5,
+        "emiss_Mkg": 1836.1
+      },
+      "highs_0pct": {
+        "ms": 2088.11,
+        "metrics": {
+          "cost_B_EGP": 57.218,
+          "tard_mo": 2.5,
+          "emiss_Mkg": 1836.1
+        },
+        "obj": 57219.920049
+      },
+      "highs_5pct": {
+        "ms": 59.55,
+        "metrics": {
+          "cost_B_EGP": 57.5676,
+          "tard_mo": 2.5,
+          "emiss_Mkg": 1836.1
+        },
+        "waste_vs_arbc_M_EGP": 349.6
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 2334.41,
+        "metrics": {
+          "cost_B_EGP": 57.219,
+          "tard_mo": 2.5,
+          "emiss_Mkg": 1836.1
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 163905.92,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=31180331832403106229572874850726735) | MPS_MATCH=EXACT | vars=1186 rows=627 treeNodes=425 scaledObj=3118033183240310622957287485072673564124000 Sx=54492092624271649086792544800000 eps=31180331832403106229572874850726735"
+      }
+    },
+    "Sens_RawMat_Plus15": {
+      "params": {
+        "objective_mode": "cost",
+        "raw_mat_mult": 1.15
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1364.06,
+        "solve_ms": 529.8,
+        "status": "OPTIMAL",
+        "obj": 60422.83647190349,
+        "bound": 60422.83647190349,
+        "gap_pct": 0,
+        "nodes": 9,
+        "proof_exists": true,
+        "proof_bytes": 937810,
+        "tail": [
+          "OPTIMAL Sens_RawMat_Plus15 obj=60422.836472 bound=60422.836472 gapPct=0.0000% rootLP=60183.126233 vars=1186 rows=625 nodes=9 pivots=9607 cuts=24 maxViol=3.20e-14 loadMs=2.6 solveMs=529.8 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_RawMat_Plus15.arbcproof treeNodes=271 eps=1448452994692057467 emitMs=815.0"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 60422.8365,
+        "cost_B_EGP": 60.4228,
+        "tard_mo": 3.1107,
+        "emiss_Mkg": 2090.12
+      },
+      "highs_0pct": {
+        "ms": 1213.24,
+        "metrics": {
+          "cost_B_EGP": 60.4228,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        },
+        "obj": 60422.836472
+      },
+      "highs_5pct": {
+        "ms": 33.78,
+        "metrics": {
+          "cost_B_EGP": 60.9208,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2089.28
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1014.84,
+        "metrics": {
+          "cost_B_EGP": 60.4228,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 93706.44,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=56788685215820712315) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=271 scaledObj=5678868521582071231537105050 Sx=939854673029580000 eps=56788685215820712315"
+      }
+    },
+    "Sens_RawMat_Minus15": {
+      "params": {
+        "objective_mode": "cost",
+        "raw_mat_mult": 0.85
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1199.24,
+        "solve_ms": 468.94,
+        "status": "OPTIMAL",
+        "obj": 52333.273148953514,
+        "bound": 52333.273148953514,
+        "gap_pct": 0,
+        "nodes": 11,
+        "proof_exists": true,
+        "proof_bytes": 840626,
+        "tail": [
+          "OPTIMAL Sens_RawMat_Minus15 obj=52333.273149 bound=52333.273149 gapPct=0.0000% rootLP=52093.562910 vars=1186 rows=625 nodes=11 pivots=10226 cuts=21 maxViol=3.20e-14 loadMs=2.6 solveMs=468.9 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_RawMat_Minus15.arbcproof treeNodes=239 eps=1191348440373156407 emitMs=715.2"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 52333.2731,
+        "cost_B_EGP": 52.3333,
+        "tard_mo": 3.0793,
+        "emiss_Mkg": 2090.12
+      },
+      "highs_0pct": {
+        "ms": 648.08,
+        "metrics": {
+          "cost_B_EGP": 52.3333,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        },
+        "obj": 52333.273149
+      },
+      "highs_5pct": {
+        "ms": 33.79,
+        "metrics": {
+          "cost_B_EGP": 52.8313,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2089.28
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1281.59,
+        "metrics": {
+          "cost_B_EGP": 52.3333,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 80105.93,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=1191348440373156407) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=239 scaledObj=119134844037315640729583850 Sx=22764646059540000 eps=1191348440373156407"
+      }
+    },
+    "Sens_Demand_Plus5": {
+      "params": {
+        "objective_mode": "cost",
+        "demand_mult": 1.05
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3450.0
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1010.68,
+        "solve_ms": 457.3,
+        "status": "OPTIMAL",
+        "obj": 59496.66701285711,
+        "bound": 59496.66701285711,
+        "gap_pct": 0,
+        "nodes": 15,
+        "proof_exists": true,
+        "proof_bytes": 458366,
+        "tail": [
+          "OPTIMAL Sens_Demand_Plus5 obj=59496.667013 bound=59496.667013 gapPct=0.0000% rootLP=59241.709362 vars=1186 rows=625 nodes=15 pivots=12162 cuts=22 maxViol=2.84e-14 loadMs=2.6 solveMs=457.3 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_Demand_Plus5.arbcproof treeNodes=113 eps=-829688316775862526 emitMs=532.8"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 59496.667,
+        "cost_B_EGP": 59.4967,
+        "tard_mo": 3.0149,
+        "emiss_Mkg": 2183.01
+      },
+      "highs_0pct": {
+        "ms": 1700.03,
+        "metrics": {
+          "cost_B_EGP": 59.4967,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2183.01
+        },
+        "obj": 59496.667013
+      },
+      "highs_5pct": {
+        "ms": 34.14,
+        "metrics": {
+          "cost_B_EGP": 60.0098,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2182.06
+        },
+        "waste_vs_arbc_M_EGP": 513.1
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1040.61,
+        "metrics": {
+          "cost_B_EGP": 59.4967,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2183.01
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 37843.16,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=2576234554157811783724802) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=113 scaledObj=257623455415781178372480229380000 Sx=43300485279302977740000 eps=2576234554157811783724802"
+      }
+    },
+    "Sens_Demand_Minus5": {
+      "params": {
+        "objective_mode": "cost",
+        "demand_mult": 0.95
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3119.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1221.46,
+        "solve_ms": 524.86,
+        "status": "OPTIMAL",
+        "obj": 53237.062759194494,
+        "bound": 53237.062759194494,
+        "gap_pct": 0,
+        "nodes": 11,
+        "proof_exists": true,
+        "proof_bytes": 723580,
+        "tail": [
+          "OPTIMAL Sens_Demand_Minus5 obj=53237.062759 bound=53237.062759 gapPct=0.0000% rootLP=53016.550573 vars=1186 rows=625 nodes=11 pivots=9656 cuts=24 maxViol=2.84e-14 loadMs=2.6 solveMs=524.9 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_Demand_Minus5.arbcproof treeNodes=205 eps=314886835598702282 emitMs=678.3"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 53237.0628,
+        "cost_B_EGP": 53.2371,
+        "tard_mo": 3.2438,
+        "emiss_Mkg": 1992.04
+      },
+      "highs_0pct": {
+        "ms": 1503.85,
+        "metrics": {
+          "cost_B_EGP": 53.2371,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1992.04
+        },
+        "obj": 53237.062759
+      },
+      "highs_5pct": {
+        "ms": 32.37,
+        "metrics": {
+          "cost_B_EGP": 53.745,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1990.19
+        },
+        "waste_vs_arbc_M_EGP": 507.9
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1415.8,
+        "metrics": {
+          "cost_B_EGP": 53.2371,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 1992.04
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 68389.95,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=553717209046885250762) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=205 scaledObj=55371720904688525076236952000 Sx=10400972186453940000 eps=553717209046885250762"
+      }
+    },
+    "Sens_Energy_Plus15": {
+      "params": {
+        "objective_mode": "cost",
+        "energy_mult": 1.15
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1128.85,
+        "solve_ms": 417.33,
+        "status": "OPTIMAL",
+        "obj": 56831.35477780347,
+        "bound": 56831.35477780347,
+        "gap_pct": 0,
+        "nodes": 15,
+        "proof_exists": true,
+        "proof_bytes": 929356,
+        "tail": [
+          "OPTIMAL Sens_Energy_Plus15 obj=56831.354778 bound=56831.354778 gapPct=0.0000% rootLP=56590.372842 vars=1186 rows=625 nodes=15 pivots=10976 cuts=13 maxViol=3.55e-14 loadMs=2.6 solveMs=417.3 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_Energy_Plus15.arbcproof treeNodes=253 eps=-5993281491415430232 emitMs=694.6"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56831.3548,
+        "cost_B_EGP": 56.8314,
+        "tard_mo": 3.1443,
+        "emiss_Mkg": 2090.12
+      },
+      "highs_0pct": {
+        "ms": 699.62,
+        "metrics": {
+          "cost_B_EGP": 56.8314,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        },
+        "obj": 56831.354778
+      },
+      "highs_5pct": {
+        "ms": 32.68,
+        "metrics": {
+          "cost_B_EGP": 57.3294,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2089.28
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1005.58,
+        "metrics": {
+          "cost_B_EGP": 56.8314,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.12
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 85164.0,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=30900206656003673000) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=253 scaledObj=3090020665600367300024107500 Sx=54371757943860000 eps=30900206656003673000"
+      }
+    },
+    "Sens_Capacity_Minus10": {
+      "params": {
+        "objective_mode": "cost",
+        "cap_mult": 0.9
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1287.44,
+        "solve_ms": 424.62,
+        "status": "OPTIMAL",
+        "obj": 56725.24111792848,
+        "bound": 56725.24111792848,
+        "gap_pct": 0,
+        "nodes": 15,
+        "proof_exists": true,
+        "proof_bytes": 879936,
+        "tail": [
+          "OPTIMAL Sens_Capacity_Minus10 obj=56725.241118 bound=56725.241118 gapPct=0.0000% rootLP=56463.761668 vars=1186 rows=625 nodes=15 pivots=14287 cuts=20 maxViol=2.49e-14 loadMs=2.5 solveMs=424.6 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_Capacity_Minus10.arbcproof treeNodes=245 eps=4259499129712879667 emitMs=847.4"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56725.2411,
+        "cost_B_EGP": 56.7252,
+        "tard_mo": 2.9669,
+        "emiss_Mkg": 2054.16
+      },
+      "highs_0pct": {
+        "ms": 754.42,
+        "metrics": {
+          "cost_B_EGP": 56.7252,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2054.16
+        },
+        "obj": 56725.241118
+      },
+      "highs_5pct": {
+        "ms": 31.94,
+        "metrics": {
+          "cost_B_EGP": 57.0072,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2053.32
+        },
+        "waste_vs_arbc_M_EGP": 282.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1054.95,
+        "metrics": {
+          "cost_B_EGP": 56.7252,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2054.16
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 82797.8,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=373194380603903911987) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=245 scaledObj=37319438060390391198737829000 Sx=6578982711207060000 eps=373194380603903911987"
+      }
+    },
+    "Sens_CarbonTax_1500": {
+      "params": {
+        "objective_mode": "cost",
+        "carbon_tax_egp_per_ton": 1500.0
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1495.36,
+        "solve_ms": 614.75,
+        "status": "OPTIMAL",
+        "obj": 59472.79831905351,
+        "bound": 59472.79831905351,
+        "gap_pct": 0,
+        "nodes": 49,
+        "proof_exists": true,
+        "proof_bytes": 937197,
+        "tail": [
+          "OPTIMAL Sens_CarbonTax_1500 obj=59472.798319 bound=59472.798319 gapPct=0.0000% rootLP=59216.099537 vars=1186 rows=625 nodes=49 pivots=17646 cuts=14 maxViol=2.13e-14 loadMs=2.6 solveMs=614.8 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_CarbonTax_1500.arbcproof treeNodes=245 eps=1120524649901034 emitMs=861.0"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 59472.7983,
+        "cost_B_EGP": 59.4728,
+        "tard_mo": 3.1973,
+        "emiss_Mkg": 2046.24
+      },
+      "highs_0pct": {
+        "ms": 853.23,
+        "metrics": {
+          "cost_B_EGP": 59.4728,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2046.24
+        },
+        "obj": 59472.798319
+      },
+      "highs_5pct": {
+        "ms": 34.84,
+        "metrics": {
+          "cost_B_EGP": 59.9617,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2025.1
+        },
+        "waste_vs_arbc_M_EGP": 488.9
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 987.34,
+        "metrics": {
+          "cost_B_EGP": 59.4728,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2046.24
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 82185.62,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=1120524649901034) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=245 scaledObj=112052464990103456857500 Sx=1884096060000 eps=1120524649901034"
+      }
+    },
+    "Sens_TakeBack_0pct": {
+      "params": {
+        "objective_mode": "cost",
+        "takeback_rate": 0.0
+      },
+      "dims": {
+        "vars": 1186,
+        "ints": 25,
+        "rows": 625,
+        "demand_kt": 3285.5
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 1282.03,
+        "solve_ms": 565.05,
+        "status": "OPTIMAL",
+        "obj": 56211.30486292848,
+        "bound": 56211.30486292848,
+        "gap_pct": 0,
+        "nodes": 13,
+        "proof_exists": true,
+        "proof_bytes": 760127,
+        "tail": [
+          "OPTIMAL Sens_TakeBack_0pct obj=56211.304863 bound=56211.304863 gapPct=0.0000% rootLP=55971.039612 vars=1186 rows=625 nodes=13 pivots=12957 cuts=24 maxViol=3.55e-14 loadMs=2.8 solveMs=565.0 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Sens_TakeBack_0pct.arbcproof treeNodes=211 eps=5665580128358304797 emitMs=700.1"
+        ]
+      },
+      "arbc_metrics": {
+        "cost_M_EGP": 56211.3049,
+        "cost_B_EGP": 56.2113,
+        "tard_mo": 3.0065,
+        "emiss_Mkg": 2090.89
+      },
+      "highs_0pct": {
+        "ms": 1301.38,
+        "metrics": {
+          "cost_B_EGP": 56.2113,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.89
+        },
+        "obj": 56211.304863
+      },
+      "highs_5pct": {
+        "ms": 31.9,
+        "metrics": {
+          "cost_B_EGP": 56.7093,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.05
+        },
+        "waste_vs_arbc_M_EGP": 498.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 1633.49,
+        "metrics": {
+          "cost_B_EGP": 56.2113,
+          "tard_mo": 3.6,
+          "emiss_Mkg": 2090.89
+        }
+      },
+      "lean4": {
+        "lean_ok": true,
+        "lean_ms": 69723.51,
+        "lean_verdict": "[LEAN4-ZERO-TRUST-VERIFIED] CERTIFIED_EPS_OPTIMAL(eps=208579764939163372573) | MPS_MATCH=EXACT | vars=1186 rows=625 treeNodes=211 scaledObj=20857976493916337257353333000 Sx=3710637307705020000 eps=208579764939163372573"
+      }
+    },
+    "Val_Sec61_DedicatedBays": {
+      "dims": {
+        "n_vars": 354,
+        "n_ints": 100,
+        "n_rows": 306,
+        "total_demand_tons": 94500.0
+      },
+      "arbc": {
+        "rc": 0,
+        "arbc_ms": 24388.64,
+        "solve_ms": 1402.94,
+        "status": "OPTIMAL",
+        "obj": 1285.1377499999994,
+        "bound": 1285.1377499999994,
+        "gap_pct": 0,
+        "nodes": 13074,
+        "proof_exists": true,
+        "proof_bytes": 41659820,
+        "tail": [
+          "OPTIMAL Val_Sec61_DedicatedBays obj=1285.137750 bound=1285.137750 gapPct=0.0000% rootLP=1284.073750 vars=354 rows=306 nodes=13074 pivots=107866 cuts=1 maxViol=0.00e+00 loadMs=1.2 solveMs=1402.9 GATE1=EXACT_PASS",
+          "[PROOF-EMIT] file=d:\\lab\\P = NP\\\ud83d\udfe2_Egypt_Steel_SupplyChain_2026_ARBC\\mps_and_proofs\\Val_Sec61_DedicatedBays.arbcproof treeNodes=48271 eps=1 emitMs=22926.1"
+        ]
+      },
+      "highs_0pct": {
+        "ms": 352.84,
+        "obj_M_EGP": 1285.1377
+      },
+      "highs_5pct": {
+        "ms": 118.35,
+        "obj_M_EGP": 1285.1377,
+        "waste_vs_arbc_M_EGP": 0.0
+      },
+      "ortools": {
+        "backend": "SCIP",
+        "status": "OPTIMAL",
+        "ms": 840.29,
+        "obj_M_EGP": 1285.1377
+      },
+      "lean4": {
+        "lean_ok": false,
+        "lean_ms": 180000.0,
+        "lean_verdict": "TIMEOUT_180s"
+      }
+    }
+  }
+}

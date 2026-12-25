@@ -1,0 +1,38 @@
+{
+  "real_plants_count": 62,
+  "total_egypt_mw": 34183.5,
+  "results": [
+    {
+      "solver": "ARBC v6.0 (--mip-opt)",
+      "status": "FEASIBLE",
+      "cost_egp": 697352462.0,
+      "ms": 20142.1,
+      "valid": true
+    },
+    {
+      "solver": "HIGHS",
+      "status": "OPTIMAL",
+      "cost_egp": 697338062.0,
+      "ms": 236.1,
+      "valid": true
+    },
+    {
+      "solver": "SCIP",
+      "status": "OPTIMAL",
+      "cost_egp": 697356942.0,
+      "ms": 44.7,
+      "valid": true
+    },
+    {
+      "solver": "Traditional Manual Control-Room",
+      "status": "FEASIBLE",
+      "cost_egp": 728330708.0,
+      "ms": 0.3,
+      "valid": true
+    }
+  ],
+  "lean4": {
+    "passed": false,
+    "ms": 2693.3
+  }
+}
