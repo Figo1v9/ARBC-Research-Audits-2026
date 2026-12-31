@@ -235,7 +235,7 @@ structure MPSModel where
 private def splitWS (s : String) : Array String :=
   ((s.replace "\t" " ").splitOn " ").filter (fun t => !t.isEmpty) |>.toArray
 
-private def parseMPS (content : String) : Option MPSModel := Id.run do
+private def parseMPS (content : String) : Except String MPSModel := do
   let rawLines := content.splitOn "\n"
   let mut sec := ""
   let mut maximize := false
@@ -265,11 +265,13 @@ private def parseMPS (content : String) : Option MPSModel := Id.run do
       if toks.isEmpty then continue
       let hdr := toks[0]!
       if hdr == "NAME" || hdr == "OBJSENSE" || hdr == "ROWS" || hdr == "COLUMNS" ||
-         hdr == "RHS" || hdr == "RANGES" || hdr == "BOUNDS" || hdr == "ENDATA" then
+         hdr == "RHS" || hdr == "BOUNDS" || hdr == "ENDATA" then
         sec := hdr
         if hdr == "OBJSENSE" && toks.size >= 2 && toks[1]!.toUpper.startsWith "MAX" then
           maximize := true
         continue
+      else
+        throw s!"unsupported MPS section '{hdr}'"
     let toks := splitWS trimmed
     if toks.isEmpty then continue
     match sec with
@@ -374,7 +376,7 @@ private def parseMPS (content : String) : Option MPSModel := Id.run do
             | "UI" =>
               isInt := isInt.set! vj true
               ub := ub.set! vj valOpt
-            | _ => pure ()
+            | _ => throw s!"unsupported MPS bound type '{btype}'"
     | _ => pure ()
 
   let mut rowTerms : Array (List (Nat × ExactRat)) := #[]
@@ -383,7 +385,7 @@ private def parseMPS (content : String) : Option MPSModel := Id.run do
     let lst := mp.toList.filter (fun (_, r) => r.num != 0)
     rowTerms := rowTerms.push lst
 
-  return some {
+  return {
     maximize := maximize,
     varNames := varNames,
     obj := obj,
@@ -494,7 +496,10 @@ private def verifyMatchesMPS (mps : MPSModel) (m : MILPCertModel) (sx : Int) (tr
     let origB := mps.rowRhs[i]!
     match rowK with
     | none =>
-      if origB.num == 0 && pr.rhs != 0 then throw s!"row {i} rhs mismatch"
+      let origSign : Int := if origB.num > 0 then 1 else if origB.num < 0 then -1 else 0
+      let proofSign : Int := if pr.rhs > 0 then 1 else if pr.rhs < 0 then -1 else 0
+      if origSign != proofSign then
+        throw s!"row {i} empty-row rhs sign mismatch (proof={pr.rhs}, orig={origB.num}/{origB.den})"
     | some (kn, kd) =>
       if pr.rhs * origB.den * kd != kn * sx * origB.num then
         throw s!"row {i} rhs mismatch (proof={pr.rhs}, orig={origB.num}/{origB.den})"
@@ -532,13 +537,13 @@ def main (args : List String) : IO UInt32 := do
     let mpsContent ← IO.FS.readFile mpsPath
     let proofContent ← IO.FS.readFile proofPath
     match ARBC.CLI.parseMPS mpsContent, ARBC.CLI.parseProofFile proofContent with
-    | none, _ =>
-      IO.eprintln s!"[REJECTED] MPS_PARSE_ERROR: {mpsPath}"
+    | .error errMsg, _ =>
+      IO.eprintln s!"[REJECTED] MPS_PARSE_ERROR: {errMsg} ({mpsPath})"
       return 2
     | _, none =>
       IO.eprintln s!"[REJECTED] PROOF_PARSE_ERROR: {proofPath}"
       return 2
-    | some mps, some (model, sx, eps, xVals, tree) =>
+    | .ok mps, some (model, sx, eps, xVals, tree) =>
       match ARBC.CLI.verifyMatchesMPS mps model sx tree with
       | .error msg =>
         IO.eprintln s!"[REJECTED] MODEL_MISMATCH_WITH_MPS: {msg}"

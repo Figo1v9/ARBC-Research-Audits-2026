@@ -424,11 +424,17 @@ theorem scaled_int_dichotomy (Sx a v : Int) (hSx : Sx > 0) (ha : a % Sx = 0) (hv
     have hd : Sx * (qv + 1) = Sx * qv + Sx := by rw [Int.mul_add, Int.mul_one]
     omega
 
+/-- Helper: checks that every variable with a nonzero objective coefficient is integer-constrained.
+    Required for soundness of `dualBoundInt` (rounding a dual bound up to the next integer)
+    when the model contains continuous variables. -/
+def objAllInt (m : MILPCertModel) : Bool :=
+  m.obj.all fun (j, c) => decide (c = 0) || isVarInt m.vars j
+
 /-- Recursive Executable Proof Tree Verifier (VIPR-style). -/
 def checkProofTree (m : MILPCertModel) (Sx : Int) (bs : List (Nat × VarBound))
     (target : Int) : ProofTree → Bool
   | .dualBound Sy ys    => checkDualBoundLeaf m bs target Sy ys
-  | .dualBoundInt Sy ys => decide (Sx = 1) && checkDualBoundIntLeaf m bs target Sy ys
+  | .dualBoundInt Sy ys => decide (Sx = 1) && objAllInt m && checkDualBoundIntLeaf m bs target Sy ys
   | .farkas ys          => checkFarkasLeaf m bs ys
   | .emptyBox           => checkEmptyBox bs
   | .branch k v l r     =>
